@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Ask on Discord
+    url: https://discord.gg/B8APARzxCp
+    about: Questions, help and chat with other players.
+  - name: Dedicated server guide
+    url: https://karagra.github.io/voxelmon-server/
+    about: Setting up and running your own server.

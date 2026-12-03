@@ -1,0 +1,64 @@
+name: Bug report
+description: Something in VoxelMon isn't working right.
+labels: ["bug"]
+body:
+  - type: dropdown
+    id: headset
+    attributes:
+      label: Headset
+      options:
+        - Meta Quest 3
+        - Meta Quest 3S
+        - Meta Quest 2
+        - Meta Quest Pro
+        - PICO 4
+        - PICO 4 Ultra
+        - Steam Frame
+        - Other
+    validations:
+      required: true
+  - type: dropdown
+    id: edition
+    attributes:
+      label: Version of the game
+      options:
+        - Full game
+        - Demo
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version number
+      description: Shown in your store's app details (for example 0.3.2).
+      placeholder: "0.3.2"
+  - type: dropdown
+    id: mode
+    attributes:
+      label: Where were you playing?
+      options:
+        - Single player
+        - Hosting friends
+        - Joined a friend
+        - On a dedicated server
+        - Tutorial camp
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What went wrong, and what did you expect instead?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can we make it happen again?
+      placeholder: |
+        1. Go to ...
+        2. Pick up ...
+        3. See ...
+  - type: textarea
+    id: media
+    attributes:
+      label: Screenshots or video
+      description: Drag images or a short clip here if you have them.

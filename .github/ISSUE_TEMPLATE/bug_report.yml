@@ -30,8 +30,8 @@ body:
     id: version
     attributes:
       label: Version number
-      description: Shown in your store's app details (for example 0.3.2).
-      placeholder: "0.3.2"
+      description: Shown in your store's app details (for example 0.3.4).
+      placeholder: "0.3.4"
   - type: dropdown
     id: mode
     attributes:
